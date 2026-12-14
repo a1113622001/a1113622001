@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 548 208" width="548" height="208" role="img" aria-label="Batch Hash — C  /  Win32">
+<title>Batch Hash — C  /  Win32</title>
+<style>text{font-family:Consolas,"Liberation Mono",monospace}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<style>
+    @keyframes pulse{to{opacity:.25}}
+    @keyframes scan{to{stroke-dashoffset:-88}}
+    @keyframes drift{to{transform:translateY(-9px)}}
+    @keyframes level{to{transform:scaleY(.23)}}
+    .flow{animation:scan 4s linear infinite}
+    .pulse{animation:pulse 1.8s ease-in-out infinite alternate}
+    .hover{animation:drift 3s ease-in-out infinite alternate}
+    .level{animation:level 1s ease-in-out infinite alternate}
+    </style><defs>
+    <clipPath id="mask"><rect width="548" height="202" rx="18"/></clipPath>
+<radialGradient id="glow"><stop offset="0%" stop-color="#392b6b" stop-opacity="1"/><stop offset="100%" stop-color="#392b6b" stop-opacity="0"/></radialGradient>
+<radialGradient id="light"><stop offset="0%" stop-color="#c0a6ff" stop-opacity="1"/><stop offset="100%" stop-color="#c0a6ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="panel" x2="0" y2="1"><stop offset="0%" stop-color="#392b6b" stop-opacity="1"/><stop offset="100%" stop-color="#0b1025" stop-opacity="1"/></linearGradient>
+</defs><g clip-path="url(#mask)"><path d="M0 0H548V202H0Z" fill="#0a1125"/>
+<circle cx="430" cy="99" r="231" fill="url(#glow)" opacity="1"/>
+<circle cx="444" cy="175" r="0.5" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="492" cy="158" r="0.6" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="350" cy="197" r="0.4" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="464" cy="123" r="0.8" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="521" cy="76" r="0.6" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="431" cy="193" r="0.9" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="297" cy="54" r="0.5" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="299" cy="137" r="0.8" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="293" cy="39" r="0.9" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="346" cy="177" r="0.7" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="519" cy="122" r="1.1" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="515" cy="170" r="0.7" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="512" cy="171" r="0.5" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="290" cy="184" r="1.4" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="403" cy="82" r="1.2" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="372" cy="113" r="0.6" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="344" cy="151" r="1.1" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="502" cy="29" r="1.0" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="371" cy="162" r="1.3" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="358" cy="50" r="0.9" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="532" cy="43" r="1.1" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="303" cy="98" r="0.7" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="540" cy="102" r="0.4" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="327" cy="121" r="0.5" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="493" cy="185" r="1.3" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="524" cy="132" r="0.9" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="378" cy="159" r="0.5" fill="#c0a6ff" opacity="0.6"/>
+<circle cx="403" cy="196" r="0.8" fill="#c0a6ff" opacity="0.6"/>
+<path d="M33 44h19" fill="none" stroke="#c0a6ff" stroke-width="3" opacity="1" />
+<text x="64" y="50" font-size="19" letter-spacing="1" font-weight="700" fill="#c0a6ff">04   WINDOWS I/O</text>
+<text x="30" y="120" style="font-family:Arial,Helvetica,sans-serif;font-size:48px;font-weight:bold;letter-spacing:-2px" fill="#f4f7ff">Batch Hash</text>
+<text x="34" y="167" font-size="21" letter-spacing="0" font-weight="400" fill="#cbd8ed">C  /  Win32</text>
+<g transform="translate(422 102)">
+<path d="M-125 -12l100 -50m35 76l121 -60" fill="none" stroke="#c0a6ff" stroke-width="2" opacity="0.6" stroke-dasharray="8 14" class="flow"/>
+<path d="M-125 -2l100 -50m35 76l121 -60" fill="none" stroke="#c0a6ff" stroke-width="2" opacity="0.6" stroke-dasharray="8 14" class="flow"/>
+<path d="M-125 8l100 -50m35 76l121 -60" fill="none" stroke="#c0a6ff" stroke-width="2" opacity="0.6" stroke-dasharray="8 14" class="flow"/>
+<path d="M-125 18l100 -50m35 76l121 -60" fill="none" stroke="#c0a6ff" stroke-width="2" opacity="0.6" stroke-dasharray="8 14" class="flow"/>
+<path d="M-125 28l100 -50m35 76l121 -60" fill="none" stroke="#c0a6ff" stroke-width="2" opacity="0.6" stroke-dasharray="8 14" class="flow"/>
+<path d="M-125 38l100 -50m35 76l121 -60" fill="none" stroke="#c0a6ff" stroke-width="2" opacity="0.6" stroke-dasharray="8 14" class="flow"/>
+<path d="M-125 48l100 -50m35 76l121 -60" fill="none" stroke="#c0a6ff" stroke-width="2" opacity="0.6" stroke-dasharray="8 14" class="flow"/>
+<g class="hover">
+<path d="M0 -73L72 -37V45L0 81L-72 45V-37Z" fill="url(#panel)"/>
+<path d="M0 -73L72 -37L0 0L-72 -37Z" fill="#7358b3"/>
+<path d="M0 -73L72 -37V45L0 81L-72 45V-37ZM-72 -37L0 0L72 -37M0 0V81" fill="none" stroke="#c0a6ff" stroke-width="2" opacity="1" />
+<path d="M12 4v62" fill="none" stroke="#c0a6ff" stroke-width="2" opacity="0.9" />
+<path d="M24 -2v62" fill="none" stroke="#c0a6ff" stroke-width="2" opacity="0.9" />
+<path d="M36 -8v62" fill="none" stroke="#c0a6ff" stroke-width="7" opacity="0.9" />
+<path d="M48 -14v62" fill="none" stroke="#c0a6ff" stroke-width="7" opacity="0.9" />
+<path d="M60 -20v62" fill="none" stroke="#c0a6ff" stroke-width="5" opacity="0.9" />
+<g transform="matrix(1 .5 0 1 -56 -7)"><path d="M14 0L7 45M32 0L25 45M1 13H43M-2 31H40" fill="none" stroke="#f8f6ff" stroke-width="5" opacity="1" /></g></g>
+</g></g>
+</svg>

@@ -1,91 +1,29 @@
-<div align="center">
+<img width="100%" alt="白夜 BAIYE · @a1113622001 · RAG / MCP / Native" src="https://raw.githubusercontent.com/a1113622001/a1113622001/main/assets/white-night.svg">
 
-<!-- ✨ 荧光动态粒子流与全息量子 Banner (Animated Quantum Particle Stream) -->
-<img src="https://raw.githubusercontent.com/a1113622001/a1113622001/main/assets/cyber-particles-banner.svg" alt="Cyber Particles Stream" width="100%" />
+我是**白夜**，写离线检索引擎、给 AI Agent 做工具，也折腾音乐播放器和 Windows 文件处理。
 
-<!-- ⚡ 动态荧光蓝打字机 (Typing Matrix) -->
-<a href="https://github.com/a1113622001">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=800&color=00D2FF&multiline=true&repeat=true&width=800&height=110&lines=%E2%9A%A1+AI+Agent+%26+Model+Context+Protocol+(MCP)+Infrastructure;%F0%9F%A7%A0+Offline+RAG+Knowledge+Engine+(4%2C456+Wiki+Pages+%2B+BGE-M3);%F0%9F%94%A5+DeepSeek+Harness+Ecosystem+%26+Real-time+Token+Analytics;%F0%9F%9B%A0%EF%B8%8F+Zero-Alloc+Stream+I%2FO+%26+Windows+Low-Level+Optimization" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- 🛡️ 赛博 HUD 状态徽章 -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=a1113622001&style=for-the-badge&color=00D2FF&label=SYSTEM+ACCESS+COUNT" alt="Visitor Count" />
-  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF66?style=for-the-badge&logo=statuspal&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP-SHIELD%20ACTIVE-7928CA?style=for-the-badge&logo=wireguard&logoColor=white" />
-  <img src="https://img.shields.io/badge/AGENTIC-DELIVERY%20ENABLED-FF007F?style=for-the-badge&logo=probot&logoColor=white" />
+  <a href="https://github.com/a1113622001/noita-wiki-zh"><img width="49%" alt="Noita 中文知识库 · Python / BGE-M3" src="https://raw.githubusercontent.com/a1113622001/a1113622001/main/assets/noita.svg"></a>
+  <a href="https://github.com/a1113622001/ssh-pro-mcp"><img width="49%" alt="SSH Pro · Python / MCP" src="https://raw.githubusercontent.com/a1113622001/a1113622001/main/assets/ssh.svg"></a><br>
+  <a href="https://github.com/a1113622001/ease-music-player"><img width="49%" alt="Ease Music 歌词增强分支 · Kotlin / Rust" src="https://raw.githubusercontent.com/a1113622001/a1113622001/main/assets/ease.svg"></a>
+  <a href="https://github.com/a1113622001/Batch-Hash-Changer"><img width="49%" alt="Batch Hash · C / Win32" src="https://raw.githubusercontent.com/a1113622001/a1113622001/main/assets/batch.svg"></a>
 </p>
 
-</div>
+### 项目索引
 
----
+- [**Noita 中文知识库**](https://github.com/a1113622001/noita-wiki-zh)　把 4,456 页 Wiki 切成 37,312 个片段，用 BM25 和 BGE-M3 混合检索，回答附原文出处。
+- [**SSH Pro MCP**](https://github.com/a1113622001/ssh-pro-mcp)　让 Agent 复用 SSH 连接，跟踪远程任务。每台主机都能单独设置只读模式。
+- [**Ease Music Player**](https://github.com/a1113622001/ease-music-player)　我的歌词增强分支。找不到同名 LRC 时，播放器会自动读取音频文件里的歌词。
+- [**Batch Hash Changer**](https://github.com/a1113622001/Batch-Hash-Changer)　用 C 写的 Windows 批处理工具。边遍历目录边处理文件，保留原始时间戳。
 
-### 🌌 核心矩阵 / Featured Project Artifacts
+另一个离线检索项目是 [**FineReport 11 知识库**](https://github.com/a1113622001/finereport-11-kb)，可以从 2,289 篇手册里查到操作步骤和对应截图。
 
-#### 🔮 [Noita 中文知识库 · 离线 RAG 问答系统](https://github.com/a1113622001/noita-wiki-zh)
-> **4,456 页 Wiki 离线镜像 · BGE-M3 向量 RAG · DeepSeek 生成 · MCP / Skill 协议生态**
-- 🎯 **痛点攻克**：彻底击穿 Wiki 官方限流壁垒，构建 100% 离线高可用检索。
-- 🧠 **检索增强**：37,312 RAG Chunks + BGE-M3 (1024d) + BGE-Reranker-v2-M3 二次精排。
-- 🔌 **协议互联**：原生适配 Model Context Protocol (MCP) 与 Agent Skills 生态。
-- 🏷️ `Python 3.10+` `BGE-M3` `DeepSeek V3 / R1` `MCP Protocol` `Vector RAG`
-
----
-
-#### ⚡ [dsh-auto-update](https://github.com/a1113622001/dsh-auto-update) & [dsh-session-stats-panel](https://github.com/a1113622001/dsh-session-stats-panel)
-> **DeepSeek Harness (Cordis) 自动化热更新引擎 & 实时会话成本看板**
-- 🔄 **无感热更**：npm 差量版本轮询 + 后台 Staging 预热，支持应用退出或 Web UI 即时热重载。
-- 💰 **成本透视**：实时统计会话 Token 吞吐率、Cache-Hit 命中率与 DeepSeek API 实时账单。
-- 🛡️ **规范工程**：基于原生 Web Components 抽屉面板与 `@deepseek-ai/schemastery` 全链路强类型约束。
-- 🏷️ `Node.js (ESM)` `Cordis Framework` `Web Components` `Analytics & Cost` `Schemastery`
-
----
-
-#### 🛠️ [Batch-Hash-Changer](https://github.com/a1113622001/Batch-Hash-Changer)
-> **Windows 批量哈希修改工具（物理簇 I/O 深度调优）**
-- 💽 **磁盘优化**：底层物理簇顺序寻道排序，大幅降低机械硬盘寻道延迟。
-- ⚡ **零内存分配**：采用流式指针追加，毫秒级快速修改文件哈希指纹，杜绝内存溢出。
-- 🏷️ `PowerShell 7+` `Windows Internals` `Zero-Alloc Stream` `High Performance`
-
----
-
-#### 🎵 [Ease Music Player](https://github.com/a1113622001/ease-music-player)
-> **嵌入式歌词解析与跨平台高性能原生音频引擎**
-- ⚡ **混合架构**：Android 客户端 + 底层 Rust 高性能原生动态音频库联动。
-- 🏷️ `Android` `Rust Core` `TypeScript` `Audio Pipeline`
-
----
-
-### ⚡ 技能武器库 / Tech Stack Armory
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,ts,js,rust,cs,powershell,bash,nodejs,vue,react,docker,git,githubactions,linux,windows&perline=8&theme=dark" />
-  </a>
-</div>
-
-<br/>
-
----
-
-<!-- 🎮 Cyber Snake Eating Contributions Animation -->
-### 🐍 活跃轨迹 / Contribution Matrix
+### 贡献轨迹
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a1113622001/a1113622001/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/a1113622001/a1113622001/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/a1113622001/a1113622001/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <img alt="白夜的 GitHub 贡献记录" src="https://raw.githubusercontent.com/a1113622001/a1113622001/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
-</div>
-
----
-
-<!-- 🌊 Footer Wave -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30,5,2,2,0&height=120&section=footer" width="100%" />
-  <p align="center">
-    <sub>✦ Designed & Crafted with Cyberpunk Particle Aesthetics by 白夜 · Powered by Antigravity ✦</sub>
-  </p>
 </div>
